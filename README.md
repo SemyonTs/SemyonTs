@@ -1,7 +1,3 @@
-# 💫 About Me:
-Now I am working on the embodiment <br>of a rather interesting idea, which can <br>be called a video game. <br>I am now learning Rust and WGSL. <br>Funny fact: My paid job is not too connected to it.
-
-
 # 💻 Tech Stack:
 ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)
 # 📊 GitHub Stats:
